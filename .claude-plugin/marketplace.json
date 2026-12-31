@@ -1,7 +1,7 @@
 {
   "name": "forgegui-plugins",
   "owner": {
-    "login": "douglasalbert217842-coder"
+    "name": "douglasalbert217842-coder"
   },
   "description": "Marketplace for ForgeGUI plugins",
   "plugins": [
