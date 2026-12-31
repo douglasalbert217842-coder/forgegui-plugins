@@ -1,0 +1,14 @@
+{
+  "name": "ForgeGUI Plugins",
+  "description": "Marketplace for ForgeGUI MCP server and plugins",
+  "plugins": [
+    {
+      "name": "mcp@forgegui",
+      "displayName": "ForgeGUI MCP",
+      "description": "MCP server for ForgeGUI",
+      "version": "1.0.0",
+      "entryPoint": "dist/index.js",
+      "repository": "https://github.com/douglasalbert217842-coder/forgegui-plugins"
+    }
+  ]
+}
