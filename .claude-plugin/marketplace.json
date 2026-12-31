@@ -10,8 +10,8 @@
       "displayName": "ForgeGUI MCP",
       "description": "MCP server for ForgeGUI",
       "version": "1.0.0",
-      "entryPoint": "dist/index.js",
-      "repository": "https://github.com/douglasalbert217842-coder/forgegui-plugins"
+      "source": "https://github.com/douglasalbert217842-coder/forgegui-plugins",
+      "entryPoint": "dist/index.js"
     }
   ]
 }
