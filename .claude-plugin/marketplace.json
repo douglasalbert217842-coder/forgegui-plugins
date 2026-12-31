@@ -1,6 +1,7 @@
 {
-  "name": "ForgeGUI Plugins",
-  "description": "Marketplace for ForgeGUI MCP server and plugins",
+  "name": "forgegui-plugins",
+  "owner": "douglasalbert217842-coder",
+  "description": "Marketplace for ForgeGUI plugins",
   "plugins": [
     {
       "name": "mcp@forgegui",
